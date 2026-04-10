@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/beril.oztan/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/aca00a56-4d87-45a2-a6aa-e6d9a39bc3a9/11e5057d-3c2d-4620-bcc5-2a88bacfcbb1/skills/docx/**)",
+      "Bash(node -e \"const {Document}=require\\(''docx''\\);console.log\\(''docx ok''\\)\")",
+      "Bash(python -c \"from pypdf import PdfReader; r=PdfReader\\(''report.pdf''\\); print\\(f''{len\\(r.pages\\)} pages''\\); [print\\(f''p{i+1}: {r.pages[i].extract_text\\(\\)[:80]}''\\) for i in range\\(3\\)]\")",
+      "Bash(python -c \"import os; size=os.path.getsize\\(''report.pdf''\\); print\\(f''report.pdf — {size:,} bytes \\({size//1024} KB\\)''\\)\")"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+text,intent
+add a study session for tomorrow,add_task
+schedule a meeting on Friday for 1 hour,add_task
+I need to study machine learning for 2 hours tomorrow,add_task
+plan 2 hours for coding this afternoon,add_task
+add a workout session on Monday,add_task
+I want to read for 1 hour tonight,add_task
+set up a study block on Wednesday,add_task
+book 3 hours for the project report on Thursday,add_task
+I need to finish the report this week,add_task
+add a review session tomorrow morning,add_task
+schedule coding practice for 2 hours on Friday,add_task
+I have to attend a team meeting tomorrow,add_task
+add a 1 hour yoga class on Tuesday,add_task
+plan a deep work session for 3 hours today,add_task
+I need to prepare my presentation for 2 hours on Monday,add_task
+schedule an interview preparation session for Friday,add_task
+add homework time for 2 hours tonight,add_task
+I want to go for a run tomorrow for 1 hour,add_task
+block time for studying algorithms on Thursday,add_task
+add a 45 minute meditation session every morning,add_task
+create a study session for math tomorrow,add_task
+I need to work on my essay for 3 hours on Wednesday,add_task
+schedule a call with the client on Friday at 10 AM,add_task
+add a gym session on Saturday for 1 hour,add_task
+I want to practice piano for 30 minutes tonight,add_task
+plan a reading session on Sunday,add_task
+book 2 hours for project brainstorming on Tuesday,add_task
+I need to revise my notes for 1 hour tomorrow,add_task
+add a team standup meeting on Monday at 9 AM,add_task
+schedule a debugging session for 2 hours today,add_task
+add an English practice session for tomorrow,add_task
+I need to study for my exam for 4 hours on Friday,add_task
+plan lunch with a friend on Thursday at noon,add_task
+add a code review session for 1 hour on Wednesday,add_task
+I want to take an online course for 2 hours this weekend,add_task
+show my schedule,show_schedule
+what is my plan for today,show_schedule
+list my tasks,show_schedule
+display my calendar,show_schedule
+what do I have planned,show_schedule
+show me what is scheduled,show_schedule
+what tasks do I have,show_schedule
+can you show my agenda,show_schedule
+view my schedule for today,show_schedule
+what is on my calendar,show_schedule
+show my weekly plan,show_schedule
+list all my upcoming tasks,show_schedule
+what is scheduled for tomorrow,show_schedule
+show tasks for this week,show_schedule
+display all my events,show_schedule
+what have I planned for Friday,show_schedule
+show me my day,show_schedule
+give me an overview of my schedule,show_schedule
+what is my agenda,show_schedule
+show my planner,show_schedule
+list everything I have scheduled,show_schedule
+what is coming up this week,show_schedule
+show the calendar,show_schedule
+what tasks are pending,show_schedule
+display my upcoming events,show_schedule
+delete my meeting,remove_task
+remove the study session,remove_task
+cancel tomorrow's task,remove_task
+I want to cancel my workout,remove_task
+delete the coding session,remove_task
+remove my yoga class,remove_task
+cancel the project meeting,remove_task
+I need to delete the review session,remove_task
+remove the presentation prep task,remove_task
+cancel my reading session,remove_task
+delete the homework block,remove_task
+remove the team standup,remove_task
+I want to cancel the brainstorming session,remove_task
+delete my exam study session,remove_task
+remove the Friday call,remove_task
+cancel the gym session,remove_task
+delete the piano practice,remove_task
+I need to cancel my lunch appointment,remove_task
+remove the English practice session,remove_task
+delete the deep work block,remove_task
+cancel my morning meditation,remove_task
+remove the debugging session,remove_task
+delete the interview prep task,remove_task
+I want to cancel the code review,remove_task
+remove the algorithm study session,remove_task
+move my meeting to Friday,reschedule_task
+reschedule the coding session to Thursday,reschedule_task
+change the task time to 3 PM,reschedule_task
+push my study session to tomorrow,reschedule_task
+move the team meeting to Monday,reschedule_task
+reschedule my workout to Saturday,reschedule_task
+I want to move the yoga class to Wednesday,reschedule_task
+change my project session to next week,reschedule_task
+push the presentation prep to Friday,reschedule_task
+move the reading session to Sunday,reschedule_task
+reschedule my homework block to tonight,reschedule_task
+change the standup to Tuesday,reschedule_task
+move my brainstorming session to Thursday,reschedule_task
+reschedule the exam study to Saturday,reschedule_task
+push my gym session to next Monday,reschedule_task
+move the piano practice to Friday evening,reschedule_task
+reschedule the lunch to next Thursday,reschedule_task
+change the English practice to tomorrow,reschedule_task
+move my debugging session to Wednesday,reschedule_task
+reschedule the code review to Friday,reschedule_task
+I need to move the meeting to a different day,reschedule_task
+change the study session time to morning,reschedule_task
+push the interview prep to next week,reschedule_task
+reschedule my algorithm practice to Sunday,reschedule_task
+move the deep work session to Thursday,reschedule_task
