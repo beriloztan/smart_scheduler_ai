@@ -97,15 +97,17 @@ streamlit run app.py
 
 ## Model Performance
 
-Trained on a custom dataset of 100 hand-labelled sentences. Evaluated on a stratified 20% held-out test set.
+Trained on a custom dataset of 100 hand-labelled sentences. Evaluated on a stratified 20% held-out test set (20 examples).
 
-| Metric | Score |
-|---|---|
-| Accuracy | 1.00 |
-| Macro F1 | 1.00 |
-| Confidence range (live) | 65% – 95% |
+| Intent | Precision | Recall | F1-Score |
+|---|---|---|---|
+| add_task | 1.00 | 1.00 | 1.00 |
+| show_schedule | 1.00 | 1.00 | 1.00 |
+| remove_task | 1.00 | 1.00 | 1.00 |
+| reschedule_task | 1.00 | 1.00 | 1.00 |
+| **Overall Accuracy** | | | **1.00** |
 
-The varying live confidence scores reflect realistic model uncertainty on unseen phrasings — the model does not output maximum confidence blindly.
+> The perfect test-set score is expected for a small, hand-crafted dataset with four lexically distinct intent classes. Live inference confidence scores range between **65% – 95%**, reflecting genuine model uncertainty on unseen or unusually phrased inputs.
 
 ---
 
